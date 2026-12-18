@@ -1,0 +1,154 @@
+{
+  "id": "onboarding-pilot",
+  "data_classification": "hypothetical",
+  "business": "Example small B2B software business \u2014 fictional validation fixture",
+  "question": "Should we increase acquisition activity or investigate and improve onboarding first?",
+  "goal": "Help new customers reach their first useful result without creating unsupported sales promises.",
+  "owner": "Example founder",
+  "constraints": [
+    "No paid tools or new hiring for this pilot.",
+    "Do not claim causation from feedback alone.",
+    "Common brief fields are intentionally shared with all four roles."
+  ],
+  "team_owners": {
+    "founder": "Example founder",
+    "tech": "Example engineering lead",
+    "design": "Example designer",
+    "sales": "Example sales lead"
+  },
+  "options": [
+    {
+      "id": "hold",
+      "title": "Keep the current approach while collecting evidence",
+      "description": "Continue current activity and gather missing funnel and customer evidence before choosing a change.",
+      "status_quo": true
+    },
+    {
+      "id": "onboarding",
+      "title": "Investigate and test onboarding improvements",
+      "description": "Instrument the journey, validate the reported problem and test a bounded improvement before broader investment."
+    },
+    {
+      "id": "acquisition",
+      "title": "Increase acquisition activity",
+      "description": "Allocate available team time to additional acquisition experiments while retaining the present onboarding."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "title": "Founder objective",
+      "domain": "strategy",
+      "kind": "owner_statement",
+      "date": "2026-11-15",
+      "source": "Fictional founder brief",
+      "owner": "Example founder",
+      "roles": [
+        "founder",
+        "tech",
+        "design",
+        "sales"
+      ],
+      "text": "Our immediate goal is successful first use by the customers we already attract. We do not yet have a reliable baseline for that outcome."
+    },
+    {
+      "id": "E2",
+      "title": "Customer feedback excerpt",
+      "domain": "customers",
+      "kind": "observation",
+      "date": "2026-11-15",
+      "source": "Fictional interview note, not a real customer",
+      "owner": "Example researcher",
+      "roles": [
+        "founder",
+        "tech",
+        "design",
+        "sales"
+      ],
+      "text": "One interview participant said they could not identify the next step after creating an account. This is one qualitative observation and does not establish prevalence or the cause of abandonment."
+    },
+    {
+      "id": "E3",
+      "title": "Engineering constraint",
+      "domain": "technical",
+      "kind": "owner_statement",
+      "date": "2026-11-15",
+      "source": "Fictional engineering note",
+      "owner": "Example engineering lead",
+      "roles": [
+        "founder",
+        "tech"
+      ],
+      "text": "Account creation is logged, but the product does not currently emit a first-use-success event. The engineering lead has not yet estimated an onboarding change."
+    },
+    {
+      "id": "E4",
+      "title": "Current onboarding journey",
+      "domain": "product",
+      "kind": "observation",
+      "date": "2026-11-15",
+      "source": "Fictional journey inspection",
+      "owner": "Example designer",
+      "roles": [
+        "founder",
+        "tech",
+        "design",
+        "sales"
+      ],
+      "text": "After account creation, the current journey opens an empty workspace. A quick-start guide exists in the help section but is not presented in the empty workspace."
+    },
+    {
+      "id": "E5",
+      "title": "Sales objection",
+      "domain": "sales",
+      "kind": "observation",
+      "date": "2026-11-15",
+      "source": "Fictional deal note",
+      "owner": "Example sales lead",
+      "roles": [
+        "founder",
+        "sales"
+      ],
+      "text": "A prospect asked whether guided setup is included. The sales lead has not confirmed the current setup service or its scope. No promise should be made until the responsible owner verifies it."
+    },
+    {
+      "id": "E6",
+      "title": "Fictional restricted-role test",
+      "domain": "finance",
+      "kind": "owner_statement",
+      "date": "2026-11-15",
+      "source": "Synthetic test record",
+      "owner": "Example founder",
+      "roles": [
+        "founder"
+      ],
+      "text": "ROLE_ONLY_TEST_TOKEN: synthetic access-control fixture."
+    },
+    {
+      "id": "E7",
+      "title": "Possible onboarding effect",
+      "domain": "performance",
+      "kind": "hypothesis",
+      "date": "2026-11-15",
+      "source": "Fictional working hypothesis",
+      "owner": "Example founder",
+      "roles": [
+        "founder",
+        "tech",
+        "design",
+        "sales"
+      ],
+      "text": "A clearer next step may improve first-use success. This is untested, and no conversion improvement or financial return has been measured."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "first-use",
+      "name": "First-use success",
+      "definition": "Define the first useful result with the product owner, then measure successful accounts divided by eligible new accounts within an agreed observation window.",
+      "baseline": "Unknown; instrumentation and observation required",
+      "target": "Agree after measuring baseline; do not invent an uplift",
+      "owner": "Example product owner"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "brand": "ExampleInvoice",
+  "data_classification": "hypothetical",
+  "goal": "Research invoicing alternatives and prepare a reviewable social post with matching image and short video.",
+  "audience": "Freelancers and small service businesses",
+  "customer_problem": "Still working on invoices after the workday ends?",
+  "cta": "Explore the product demo before choosing a tool.",
+  "visual_brief": "A natural commercial photograph of an adult independent designer at a clean home-office desk, calmly organizing a few paper invoices beside a closed notebook and a laptop with a blank neutral screen. Soft morning window light, warm neutral colors, believable hands and stationery, no readable text.",
+  "approved_claims": [
+    "Create and send invoices."
+  ],
+  "research": {
+    "name": "Fictional invoicing tool",
+    "website": null,
+    "category": "web invoicing software",
+    "country": "India",
+    "target_customer": "freelancers and small service businesses",
+    "keywords": [
+      "invoice",
+      "invoices",
+      "invoicing",
+      "recurring"
+    ],
+    "goal": "Build a source-backed comparison shortlist and identify pricing and market-fit questions to resolve before positioning a new offering.",
+    "questions": [
+      "Do they support recurring invoices?",
+      "What pricing and billing terms are mentioned?"
+    ],
+    "competitors": []
+  }
+}
